@@ -61,7 +61,7 @@ Set up a development environment on any infrastructure, with a single command.
 * __Extensibility__: Enable extensibility with plugin or provider development. Moreover, in any dynamic language, not just Go(Contributions welcome here!).
 * __Security__: Automatically creates a VPN connection between the client machine and the development environment, ensuring a fully secure connection.
 * __All Ports__: The VPN connection enables access to all ports on the development environments, removing the need to setup port forwards over SSH connection.
-* __Works on my Machine__: Never experience it again.
+* __Works on my Machine__: Never experience this problem again.
 ## Quick Start
 ### Mac / Linux
 ```bash
